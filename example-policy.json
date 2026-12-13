@@ -1,0 +1,6 @@
+{
+  "schema": "aidid-recovery-policy-v1",
+  "services": ["nginx.service"],
+  "mounts": [{"target": "/", "writable": true}],
+  "http": [{"url": "http://127.0.0.1:8080/health", "status": 200}]
+}
